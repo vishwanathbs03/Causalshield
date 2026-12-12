@@ -1,0 +1,13 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0b1120"/>
+  <g opacity="0.15" stroke="#38bdf8" stroke-width="1">
+    <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200"/>
+    <path d="M150 0V630M350 0V630M550 0V630M750 0V630M950 0V630"/>
+  </g>
+  <path d="M170 155L270 194V276C270 338 227 390 170 410C113 390 70 338 70 276V194L170 155Z" fill="#0f172a" stroke="#38bdf8" stroke-width="8"/>
+  <path d="M132 286L159 312L214 252" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="170" cy="215" r="9" fill="#60a5fa"/>
+  <text x="330" y="255" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="2">CAUSALSHIELD AI</text>
+  <text x="330" y="318" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600" letter-spacing="3">INTELLIGENT INCIDENT RESPONSE</text>
+  <text x="330" y="382" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="24">Autonomous Intelligence. Verified Recovery. Human Control.</text>
+</svg>

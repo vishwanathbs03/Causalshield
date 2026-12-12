@@ -1,0 +1,310 @@
+/* CausalShield AI — Product Overview Design System (Recreated from Plumbline Reference) */
+
+.cs-overview-root {
+  --ov-carbon: #0c0c0e;
+  --ov-panel: #17171a;
+  --ov-raised: #212126;
+  --ov-line: #2e2e34;
+  --ov-bone: #edebe6;
+  --ov-ash: #9b9aa1;
+  --ov-ink: #0c0c0e;
+  --ov-accent-brand: #0e4d8b;
+  --ov-accent-iris: #38bdf8;
+  --ov-accent-violet: #3b82f6;
+  --ov-blocking: #ff6a5c;
+  --ov-major: #f0a03c;
+  --ov-minor: #74a7f0;
+  --ov-ok: #3dc48a;
+
+  background-color: var(--ov-carbon);
+  color: var(--ov-bone);
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.cs-overview-root .font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  font-stretch: 118%;
+}
+
+.cs-overview-root .font-label {
+  font-family: var(--font-label), "Arial Narrow", sans-serif;
+  font-stretch: 72%;
+}
+
+.cs-overview-root .font-mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+.cs-overview-root main h2 {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  font-weight: 800;
+  font-stretch: 112%;
+}
+
+/* Color utility helpers matching reference tokens */
+.bg-ov-carbon {
+  background-color: var(--ov-carbon);
+}
+.bg-ov-panel {
+  background-color: var(--ov-panel);
+}
+.bg-ov-raised {
+  background-color: var(--ov-raised);
+}
+.bg-ov-ink {
+  background-color: var(--ov-ink);
+}
+.bg-ov-bone {
+  background-color: var(--ov-bone);
+}
+.bg-ov-line {
+  background-color: var(--ov-line);
+}
+.border-ov-line {
+  border-color: var(--ov-line);
+}
+.text-ov-bone {
+  color: var(--ov-bone);
+}
+.text-ov-carbon {
+  color: var(--ov-carbon);
+}
+.text-ov-ink {
+  color: var(--ov-ink);
+}
+.text-ov-blocking {
+  color: var(--ov-blocking);
+}
+.bg-ov-blocking {
+  background-color: var(--ov-blocking);
+}
+.text-ov-minor {
+  color: var(--ov-minor);
+}
+.bg-ov-minor {
+  background-color: var(--ov-minor);
+}
+.text-ov-ok {
+  color: var(--ov-ok);
+}
+.bg-ov-ok {
+  background-color: var(--ov-ok);
+}
+.text-ov-iris {
+  color: var(--ov-accent-iris);
+}
+.bg-ov-accent-brand {
+  background: linear-gradient(135deg, #0b2e59 0%, #143d73 52%, #1d3578 100%);
+}
+
+/* Grid & Contour Architectural Backgrounds */
+.ov-guides {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0) 0px,
+      rgba(0, 0, 0, 0) calc(25% - 1px),
+      rgba(237, 235, 230, 0.07) calc(25% - 1px),
+      rgba(237, 235, 230, 0.07) 25%
+    ),
+    repeating-linear-gradient(
+      rgba(0, 0, 0, 0) 0px,
+      rgba(0, 0, 0, 0) 119px,
+      rgba(237, 235, 230, 0.043) 119px,
+      rgba(237, 235, 230, 0.043) 120px
+    );
+}
+
+.ov-guides-dark {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0) 0px,
+      rgba(0, 0, 0, 0) calc(25% - 1px),
+      rgba(255, 255, 255, 0.08) calc(25% - 1px),
+      rgba(255, 255, 255, 0.08) 25%
+    ),
+    repeating-linear-gradient(
+      rgba(0, 0, 0, 0) 0px,
+      rgba(0, 0, 0, 0) 119px,
+      rgba(255, 255, 255, 0.05) 119px,
+      rgba(255, 255, 255, 0.05) 120px
+    );
+}
+
+.ov-contours {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400' fill='none' stroke='%23edebe6' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M-20 300 C 80 240 160 330 260 270 S 440 180 620 250'/%3E%3Cpath d='M-20 270 C 90 210 170 300 270 240 S 450 150 620 220'/%3E%3Cpath d='M-20 240 C 100 180 180 270 280 210 S 460 120 620 190'/%3E%3Cpath d='M-20 210 C 110 150 190 240 290 180 S 470 90 620 160'/%3E%3Cpath d='M-20 180 C 120 120 200 210 300 150 S 480 60 620 130'/%3E%3Cpath d='M-20 150 C 130 90 210 180 310 120 S 490 30 620 100'/%3E%3Cpath d='M-20 120 C 140 60 220 150 320 90 S 500 0 620 70'/%3E%3C/svg%3E");
+  background-size: 900px auto;
+}
+
+/* Paper Surface Texture */
+.ov-paper {
+  color: rgb(12, 12, 14);
+  background-color: rgb(236, 234, 228);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  box-shadow:
+    rgba(255, 255, 255, 0.6) 0px 1px inset,
+    rgba(0, 0, 0, 0.7) 0px 30px 60px -20px,
+    rgba(0, 0, 0, 0.6) 0px 12px 24px -12px;
+}
+
+/* Scroll Reveal (Progressive Enhancement: visible by default if JS fails) */
+.ov-reveal {
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ov-reveal.ov-reveal-pending {
+  opacity: 0;
+  transform: translateY(28px);
+}
+.ov-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Animations */
+@keyframes ov-marquee {
+  0% {
+    transform: translateX(0px);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.ov-marquee {
+  animation: 38s linear 0s infinite normal none running ov-marquee;
+}
+
+@keyframes ov-swap-in {
+  0%,
+  24% {
+    opacity: 0;
+    transform: translateY(0.35em);
+  }
+  38%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+.ov-swap-in {
+  animation: 5s cubic-bezier(0.16, 1, 0.3, 1) 0s 1 normal both running ov-swap-in;
+}
+
+.ov-strike-bg {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  background-image: linear-gradient(currentcolor, currentcolor);
+  background-position: 0px 92%;
+  background-repeat: no-repeat;
+  background-size: 0px 0.06em;
+  animation: 2.4s cubic-bezier(0.65, 0, 0.35, 1) 0.2s 1 normal forwards running ov-underline-bg;
+}
+@keyframes ov-underline-bg {
+  0%,
+  15% {
+    background-size: 0px 0.06em;
+  }
+  100% {
+    background-size: 100% 0.06em;
+  }
+}
+
+@keyframes ov-finding-pop {
+  0%,
+  30% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+  42%,
+  92% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.ov-finding-pop {
+  animation: 5.5s ease-out 0s infinite normal none running ov-finding-pop;
+}
+
+@keyframes ov-scan-y {
+  0% {
+    top: -4rem;
+  }
+  60%,
+  100% {
+    top: 100%;
+  }
+}
+.ov-scan-y {
+  animation: 4.5s cubic-bezier(0.45, 0, 0.55, 1) 0s infinite normal none running ov-scan-y;
+}
+
+@keyframes ov-box-in {
+  0%,
+  30% {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  42%,
+  92% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.ov-box-in {
+  animation: 5.5s ease-out 0s infinite normal none running ov-box-in;
+}
+
+@keyframes ov-plumb-swing {
+  0% {
+    transform: rotate(14deg);
+  }
+  30% {
+    transform: rotate(-9deg);
+  }
+  55% {
+    transform: rotate(5deg);
+  }
+  75% {
+    transform: rotate(-2deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+.ov-plumb-swing {
+  animation: 1.8s cubic-bezier(0.33, 0.9, 0.4, 1) 0.2s 1 normal both running ov-plumb-swing;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ov-marquee,
+  .ov-swap-in,
+  .ov-strike-bg,
+  .ov-finding-pop,
+  .ov-box-in,
+  .ov-plumb-swing {
+    animation: none !important;
+  }
+  .ov-strike-bg {
+    background-size: 100% 0.06em;
+  }
+  .ov-scan-y {
+    display: none;
+  }
+  .ov-reveal,
+  .ov-reveal.ov-reveal-pending {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

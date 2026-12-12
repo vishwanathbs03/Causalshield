@@ -1,0 +1,60 @@
+/* Shared Problem Visual Cards tokens & paper surface (extracted from overview.css) */
+.cs-problem-cards {
+  --ov-panel: #17171a;
+  --ov-line: #2e2e34;
+  --ov-bone: #edebe6;
+  --ov-ink: #0c0c0e;
+  --ov-blocking: #ff6a5c;
+  --ov-minor: #74a7f0;
+  --ov-ok: #3dc48a;
+}
+
+.cs-problem-cards .ov-paper {
+  color: rgb(12, 12, 14);
+  background-color: rgb(236, 234, 228);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  box-shadow:
+    rgba(255, 255, 255, 0.6) 0px 1px inset,
+    rgba(0, 0, 0, 0.7) 0px 30px 60px -20px,
+    rgba(0, 0, 0, 0.6) 0px 12px 24px -12px;
+}
+
+.cs-problem-cards .bg-ov-panel {
+  background-color: var(--ov-panel);
+}
+
+.cs-problem-cards .border-ov-line {
+  border-color: var(--ov-line);
+}
+
+.cs-problem-cards .text-ov-bone {
+  color: var(--ov-bone);
+}
+
+.cs-problem-cards .text-ov-ink {
+  color: var(--ov-ink);
+}
+
+.cs-problem-cards .text-ov-blocking {
+  color: var(--ov-blocking);
+}
+
+.cs-problem-cards .bg-ov-blocking {
+  background-color: var(--ov-blocking);
+}
+
+.cs-problem-cards .text-ov-minor {
+  color: var(--ov-minor);
+}
+
+.cs-problem-cards .bg-ov-minor {
+  background-color: var(--ov-minor);
+}
+
+.cs-problem-cards .text-ov-ok {
+  color: var(--ov-ok);
+}
+
+.cs-problem-cards .bg-ov-ok {
+  background-color: var(--ov-ok);
+}
